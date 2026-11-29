@@ -62,9 +62,6 @@ export default function Hero() {
       gsap.set(preHeader, { opacity: 0, y: 10 });
       gsap.set(bottomBlock, { opacity: 0, y: 16 });
       gsap.set(metricLabels, { opacity: 0, y: 8 });
-      metricValues.forEach((el) => {
-        el.textContent = "+0";
-      });
 
       if (desktop) {
         gsap.set(splitLines, { y: "100%" });
@@ -120,12 +117,12 @@ export default function Hero() {
 
       metricValues.forEach((el, index) => {
         const target = Number(el.dataset.target);
-        const counter = { value: 0 };
+        const counter = { value: target };
 
-        timeline.to(
+        timeline.from(
           counter,
           {
-            value: target,
+            value: 0,
             duration: 1.35,
             ease: "power2.out",
             snap: { value: 1 },
@@ -204,9 +201,13 @@ export default function Hero() {
 
         <div className="hero-title-block">
           <h1 className="type-hero-title">
-            <span className="hero-title-unified">{h1Full}</span>
+            <span className="sr-only">{h1Full}</span>
 
-            <span className="hero-title-split">
+            <span className="hero-title-unified" aria-hidden="true">
+              {h1Full}
+            </span>
+
+            <span className="hero-title-split" aria-hidden="true">
               {h1Lines.map((line) => (
                 <span key={line} className="block overflow-hidden">
                   <span className="hero-line block will-change-transform">{line}</span>
@@ -223,9 +224,8 @@ export default function Hero() {
                 <p
                   className="hero-metric-value type-hero-metric"
                   data-target={value}
-                  aria-live="polite"
                 >
-                  +0
+                  +{value}
                 </p>
                 <p className="hero-metric-label type-eyebrow">{label}</p>
               </div>

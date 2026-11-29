@@ -7,7 +7,7 @@
     "siteName": "Raulyn Ladera Portfolio"
   },
   "header": {
-    "brand": "Soy, Raulyn Ladera. 🇻🇪",
+    "brand": "Soy Raulyn Ladera. 🇻🇪",
     "homeAria": "Raulyn Ladera — Inicio",
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú",
@@ -47,7 +47,7 @@
     ],
     "skills": [
       "Product Design",
-      "Adobe siute",
+      "Adobe Suite",
       "Design System",
       "Visual Design",
       "Leadership",
@@ -93,7 +93,7 @@
       "home": "Inicio",
       "projects": "Proyectos",
       "cv": "CV",
-      "linkedin": "Linkedin",
+      "linkedin": "LinkedIn",
       "contact": "Contáctame"
     }
   },
