@@ -25,7 +25,7 @@
     "summaryCards": [
       { "id": "role", "label": "Rol", "value": "UI Design Senior", "accent": true },
       { "id": "tools", "label": "Herramientas", "value": "Figma", "accent": false },
-      { "id": "duration", "label": "Duración", "value": "+4 año y continuamos.", "accent": false },
+      { "id": "duration", "label": "Duración", "value": "+4 años y continuamos.", "accent": false },
       { "id": "principles", "label": "Principios", "value": "Confianza · Modernidad · Simplicidad", "accent": false },
       { "id": "product", "label": "Producto", "value": "App Qik Banco Digital", "accent": false },
       { "id": "keyResult", "label": "Resultado clave", "value": "Una base que evolucionó a Cobalt Design System", "accent": true }
@@ -87,7 +87,7 @@
     "summaryCards": [
       { "id": "role", "label": "Rol", "value": "Design System Lead", "accent": true },
       { "id": "tools", "label": "Herramientas", "value": "Figma · Jira · Confluence", "accent": false },
-      { "id": "duration", "label": "Duración", "value": "+1 años y continuamos.", "accent": false },
+      { "id": "duration", "label": "Duración", "value": "+1 año y continuamos.", "accent": false },
       { "id": "principles", "label": "Principios", "value": "Gobernanza · Design Tokens · Atomic Design", "accent": false },
       { "id": "enabler", "label": "Habilitador de", "value": "Themes · Modes · Colaboración Design → DEV", "accent": false },
       { "id": "keyResult", "label": "Resultado clave", "value": "+100% velocidad en Design → DEV", "accent": true }
@@ -178,7 +178,7 @@
     ],
     "structureClosing": "No existe una única forma \"correcta\" de estructurar Figma — la clave fue adaptar la arquitectura recomendada a cómo Qik realmente trabaja.",
     "gridCaptions": {
-      "organization": "Todos colaboran dentro de Figma, sin embargo existen reglas para el equipo de Product que son lo que velan por mantener este software organizado.",
+      "organization": "Todos colaboran dentro de Figma, sin embargo existen reglas para el equipo de Product que son los que velan por mantener este software organizado.",
       "projects": "Para garantizar una buena organización se propuso crear los proyectos basados en funcionalidades, producto y equipos externos al de Product Design."
     },
     "gridAlts": {

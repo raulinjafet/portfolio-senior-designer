@@ -26,11 +26,7 @@ export default function CaseStudyNextMarquee({
 
   const items = (keyPrefix: string) =>
     Array.from({ length: repeatCount }, (_, index) => (
-      <span
-        key={`${keyPrefix}-${index}`}
-        className="cs-next-marquee__item"
-        aria-hidden={keyPrefix !== "a" || index > 0}
-      >
+      <span key={`${keyPrefix}-${index}`} className="cs-next-marquee__item" aria-hidden="true">
         {resolvedLabel}
       </span>
     ));
