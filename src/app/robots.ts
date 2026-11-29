@@ -11,7 +11,8 @@ export default function robots(): MetadataRoute.Robots {
       },
       {
         userAgent: "Google-Extended",
-        disallow: "/",
+        allow: "/",
+        disallow: ["/casa-creativa/"],
       },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,
