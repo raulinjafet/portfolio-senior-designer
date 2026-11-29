@@ -203,16 +203,18 @@ export default function Hero() {
           <h1 className="type-hero-title">
             <span className="sr-only">{h1Full}</span>
 
-            <span className="hero-title-unified" aria-hidden="true">
-              {h1Full}
-            </span>
+            <span className="hero-title-visual" aria-hidden="true">
+              <span className="hero-title-unified">{h1Full}</span>
 
-            <span className="hero-title-split" aria-hidden="true">
-              {h1Lines.map((line) => (
-                <span key={line} className="block overflow-hidden">
-                  <span className="hero-line block will-change-transform">{line}</span>
-                </span>
-              ))}
+              <span className="hero-title-split">
+                {h1Lines.map((line) => (
+                  <span key={line} className="block overflow-hidden" aria-hidden="true">
+                    <span className="hero-line block will-change-transform" aria-hidden="true">
+                      {line}
+                    </span>
+                  </span>
+                ))}
+              </span>
             </span>
           </h1>
         </div>

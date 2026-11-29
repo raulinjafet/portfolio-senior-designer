@@ -75,6 +75,10 @@
     padding-top: var(--spacing-x-small);
   }
 
+  .hero-title-visual {
+    display: contents;
+  }
+
   .hero-title-unified {
     display: block;
     text-wrap: pretty;
