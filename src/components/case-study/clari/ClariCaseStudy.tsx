@@ -58,6 +58,16 @@ export default function ClariCaseStudy() {
                 {paragraph}
               </p>
             ))}
+            <div className="cs-animate-text cs-clari-challenge-cta">
+              <a
+                href="https://claripos.vercel.app/lp"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-tertiary-sm"
+              >
+                {t("viewProject")}
+              </a>
+            </div>
           </div>
         </div>
       </section>
@@ -88,7 +98,7 @@ export default function ClariCaseStudy() {
               src={`${ASSET_BASE}/showcase-component.webp`}
               alt={t("showcaseAlt")}
               fill
-              className="object-cover"
+              className="cs-case-media-fit"
               sizes="(max-width: 1056px) 100vw, 1056px"
             />
           </div>
@@ -126,7 +136,7 @@ export default function ClariCaseStudy() {
                   src={`${ASSET_BASE}/grid-01.webp`}
                   alt={t("gridAlts.fiados")}
                   fill
-                  className="object-cover"
+                  className="cs-case-media-fit"
                   sizes="(max-width: 768px) 100vw, 407px"
                 />
               </div>
@@ -151,7 +161,7 @@ export default function ClariCaseStudy() {
                   src={`${ASSET_BASE}/grid-02.webp`}
                   alt={t("gridAlts.multimoneda")}
                   fill
-                  className="object-cover"
+                  className="cs-case-media-fit"
                   sizes="(max-width: 768px) 100vw, 407px"
                 />
               </div>
@@ -166,7 +176,7 @@ export default function ClariCaseStudy() {
                   src={`${ASSET_BASE}/grid-03.webp`}
                   alt={t("gridAlts.product")}
                   fill
-                  className="object-cover"
+                  className="cs-case-media-fit"
                   sizes="(max-width: 768px) 100vw, 407px"
                 />
               </div>

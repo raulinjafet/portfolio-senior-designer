@@ -152,6 +152,7 @@
       "impact": "The impact",
       "learning": "The learning"
     },
+    "viewProject": "View project",
     "challengeParagraphs": [
       "Running a minimarket and rotisserie chicken business in Venezuela, I faced a critical gap between market POS/ERP systems and what actually happens at the register. Every existing solution required a computer or tablet, stable internet, extra investment in UPS backup power, and was packed with unnecessary corporate features.",
       "At peak hours, charging a sale meant weighing the product, opening a calculator, looking up the day's exchange rate (BCV), and multiplying manually. Poor traceability also left the business blind to real profit, critical inventory, and accounts receivable (informal credit)."

@@ -230,7 +230,23 @@
     inset: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
+  }
+
+  .cs-case-media-fit {
+    object-fit: contain;
+  }
+
+  /* Figma wide frames: 1056×600, 88px radius — fit full asset (no crop) */
+  .cs-cobalt-hero-media-frame,
+  .cs-cobalt-showcase-frame,
+  .cs-claridad-hero-media-frame,
+  .cs-claridad-showcase-frame,
+  .cs-designops-hero-media-frame,
+  .cs-designops-showcase-frame {
+    max-width: 66rem; /* 1056px */
+    aspect-ratio: 1056 / 600;
+    border-radius: var(--radius-xlarge);
   }
 
   .cs-case-video__toggle {

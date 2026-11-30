@@ -1,1 +1,6 @@
-/* ─── Caso draft: Clari POS (reusa layout Cobalt) ─── */
+/* ─── Caso: Clari POS (reusa layout Cobalt) ─── */
+@layer components {
+  .cs-clari-challenge-cta {
+    padding-top: var(--spacing-x-small);
+  }
+}

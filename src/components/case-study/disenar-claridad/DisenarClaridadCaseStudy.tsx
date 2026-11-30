@@ -133,7 +133,7 @@ export default function DisenarClaridadCaseStudy() {
                   src={`${ASSET_BASE}/principles-loader.png`}
                   alt={t("gridAlts.loader")}
                   fill
-                  className="object-cover"
+                  className="cs-case-media-fit"
                   sizes="(max-width: 768px) 100vw, 407px"
                 />
               </div>
@@ -175,7 +175,7 @@ export default function DisenarClaridadCaseStudy() {
                   src={`${ASSET_BASE}/principles-credits.png`}
                   alt={t("gridAlts.credits")}
                   fill
-                  className="object-cover"
+                  className="cs-case-media-fit"
                   sizes="(max-width: 768px) 100vw, 407px"
                 />
               </div>

@@ -120,7 +120,7 @@ export default function DesignOpsEnQikCaseStudy() {
                   src={`${ASSET_BASE}/image-point-figma.png`}
                   alt={t("gridAlts.diagram")}
                   fill
-                  className="object-cover"
+                  className="cs-case-media-fit"
                   sizes="(max-width: 768px) 100vw, 407px"
                 />
               </div>
@@ -135,7 +135,7 @@ export default function DesignOpsEnQikCaseStudy() {
                   src={`${ASSET_BASE}/name-pages-into-files.png`}
                   alt={t("gridAlts.nomenclature")}
                   fill
-                  className="object-cover"
+                  className="cs-case-media-fit"
                   sizes="(max-width: 768px) 100vw, 407px"
                 />
               </div>
@@ -147,7 +147,7 @@ export default function DesignOpsEnQikCaseStudy() {
                   src={`${ASSET_BASE}/figma-file-list.png`}
                   alt={t("gridAlts.fileList")}
                   fill
-                  className="object-cover"
+                  className="cs-case-media-fit"
                   sizes="(max-width: 768px) 100vw, 407px"
                 />
               </div>
@@ -162,7 +162,7 @@ export default function DesignOpsEnQikCaseStudy() {
                   src={`${ASSET_BASE}/organizacion-proyectos-archivos.png`}
                   alt={t("gridAlts.orgProjects")}
                   fill
-                  className="object-cover"
+                  className="cs-case-media-fit"
                   sizes="(max-width: 768px) 100vw, 407px"
                 />
               </div>
@@ -199,7 +199,7 @@ export default function DesignOpsEnQikCaseStudy() {
               src={`${ASSET_BASE}/showcase-figma-qik.png`}
               alt={t("showcaseAlt")}
               fill
-              className="object-cover"
+              className="cs-case-media-fit"
               sizes="(max-width: 1056px) 100vw, 1056px"
             />
           </div>

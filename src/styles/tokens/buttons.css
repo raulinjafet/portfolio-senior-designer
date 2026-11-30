@@ -55,6 +55,19 @@
     color: var(--spec-btn-tertiary-text-hover);
   }
 
+  /* button/tertiary_small — case study external CTA */
+  .btn-tertiary-sm {
+    background-color: var(--spec-btn-tertiary-bg-enabled);
+    color: var(--spec-btn-tertiary-text-enabled);
+    padding: var(--spacing-2x-small) var(--spacing-x-small);
+    font-size: var(--font-size-xs);
+  }
+
+  .btn-tertiary-sm:hover {
+    background-color: var(--spec-btn-tertiary-bg-hover);
+    color: var(--spec-btn-tertiary-text-hover);
+  }
+
   /* Case study — button-back-to-home */
   .btn-back {
     display: inline-flex;

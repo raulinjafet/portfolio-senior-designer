@@ -152,6 +152,7 @@
       "impact": "El impacto",
       "learning": "El aprendizaje"
     },
+    "viewProject": "Ver proyecto",
     "challengeParagraphs": [
       "Al operar un minimarket y venta de pollos en Venezuela, me enfrenté a una brecha crítica entre los sistemas POS/ERP del mercado y la realidad del mostrador. Todas las soluciones existentes exigían computadora o tablet, conexión estable a internet, inversión extra en respaldos eléctricos (UPS) y estaban saturadas de funciones corporativas innecesarias.",
       "En hora pico, cobrar una venta requería pesar el producto, abrir una calculadora, buscar la tasa cambiaria del día (BCV) y multiplicar manualmente. Además, la falta de trazabilidad dejaba al negocio a ciegas sobre ganancias reales, inventario crítico y cuentas por cobrar (fiados)."

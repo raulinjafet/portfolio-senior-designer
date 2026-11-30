@@ -67,9 +67,10 @@
     margin-inline: auto;
     width: 100%;
     max-width: var(--cs-designops-wide);
-    aspect-ratio: 1056 / 704;
+    aspect-ratio: 1056 / 600;
     overflow: hidden;
     border-radius: var(--radius-xlarge);
+    background-color: var(--surface);
   }
 
   .cs-designops-editorial {
@@ -233,6 +234,7 @@
     overflow: hidden;
     border-radius: var(--radius-large);
     width: 100%;
+    background-color: var(--surface);
   }
 
   .cs-designops-principles-media--square {

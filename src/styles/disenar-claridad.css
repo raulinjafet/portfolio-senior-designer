@@ -67,9 +67,10 @@
     margin-inline: auto;
     width: 100%;
     max-width: var(--cs-claridad-wide);
-    aspect-ratio: 1056 / 704;
+    aspect-ratio: 1056 / 600;
     overflow: hidden;
     border-radius: var(--radius-xlarge);
+    background-color: var(--surface);
   }
 
   .cs-claridad-editorial {
@@ -180,6 +181,7 @@
     aspect-ratio: 1056 / 600;
     overflow: hidden;
     border-radius: var(--radius-xlarge);
+    background-color: var(--surface);
   }
 
   .cs-claridad-dot-list {
@@ -232,6 +234,7 @@
     overflow: hidden;
     border-radius: var(--radius-large);
     width: 100%;
+    background-color: var(--surface);
   }
 
   .cs-claridad-principles-media--square {
@@ -264,10 +267,11 @@
     inset: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
   }
 
   .cs-claridad-loader-phone .cs-claridad-video {
+    object-fit: cover;
     object-position: top center;
   }
 

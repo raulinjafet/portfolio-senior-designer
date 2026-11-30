@@ -90,7 +90,7 @@ export default function CobaltDesignSystemCaseStudy() {
               src={`${ASSET_BASE}/image-fundation-dls.png`}
               alt={t("showcaseAlt")}
               fill
-              className="object-cover"
+              className="cs-case-media-fit"
               sizes="(max-width: 1056px) 100vw, 1056px"
             />
           </div>
@@ -130,7 +130,7 @@ export default function CobaltDesignSystemCaseStudy() {
                   src={`${ASSET_BASE}/image-spacing-tokens.png`}
                   alt={t("gridAlts.spacing")}
                   fill
-                  className="object-cover"
+                  className="cs-case-media-fit"
                   sizes="(max-width: 768px) 100vw, 407px"
                 />
               </div>
@@ -155,7 +155,7 @@ export default function CobaltDesignSystemCaseStudy() {
                   src={`${ASSET_BASE}/tokens-colors.png`}
                   alt={t("gridAlts.colors")}
                   fill
-                  className="object-cover"
+                  className="cs-case-media-fit"
                   sizes="(max-width: 768px) 100vw, 407px"
                 />
               </div>
@@ -170,7 +170,7 @@ export default function CobaltDesignSystemCaseStudy() {
                   src={`${ASSET_BASE}/icon-grid.png`}
                   alt={t("gridAlts.icons")}
                   fill
-                  className="object-cover"
+                  className="cs-case-media-fit"
                   sizes="(max-width: 768px) 100vw, 407px"
                 />
               </div>
