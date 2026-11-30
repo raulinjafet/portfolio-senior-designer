@@ -5,6 +5,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useTranslations } from "next-intl";
 import { useRef } from "react";
+import HeroMagneticDots from "@/components/motion/HeroMagneticDots";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -194,7 +195,7 @@ export default function Hero() {
       className="hero-band"
       aria-label={t("ariaLabel")}
     >
-      <div className="hero-band-grid" aria-hidden="true" />
+      <HeroMagneticDots />
 
       <div className="hero-inner container-site">
         <p className="hero-preheader type-eyebrow">{t("eyebrow")}</p>

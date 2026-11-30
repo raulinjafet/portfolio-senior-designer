@@ -4,6 +4,7 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import Link from "next/link";
 import { useRef, type ReactNode } from "react";
+import HeroMagneticDots from "@/components/motion/HeroMagneticDots";
 import Magnetic from "@/components/motion/Magnetic";
 
 type CaseStudyHeroProps = {
@@ -81,7 +82,7 @@ export default function CaseStudyHero({
       data-header-inverse
       aria-labelledby="case-hero-title"
     >
-      <div className="hero-band-grid" aria-hidden="true" />
+      <HeroMagneticDots />
 
       <div
         className={`hero-inner container-site cs-case-hero-inner${

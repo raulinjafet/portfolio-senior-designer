@@ -29,22 +29,17 @@
   .hero-band-grid {
     position: absolute;
     inset: 0;
+    z-index: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
     pointer-events: none;
-    opacity: var(--hero-dot-opacity);
     will-change: transform;
     transform-origin: center top;
-    background-image: radial-gradient(
-      circle at center,
-      color-mix(in srgb, var(--on-hero) 22%, transparent) 1px,
-      transparent 1px
-    );
-    background-size: 18px 18px;
-    background-position: top left;
   }
 
   @media (min-width: 1024px) {
     .hero-band-grid {
-      background-size: 20px 20px;
       mask-image: radial-gradient(ellipse 745px 550px at 0% 0%, black 30%, transparent 75%);
     }
   }
