@@ -247,6 +247,32 @@
     max-width: 66rem; /* 1056px */
     aspect-ratio: 1056 / 600;
     border-radius: var(--radius-xlarge);
+    box-sizing: border-box;
+  }
+
+  /* Figma showcase insets (112×218 @ 1056) — image sits inside, clip content off */
+  .cs-cobalt-showcase-frame,
+  .cs-claridad-showcase-frame,
+  .cs-designops-showcase-frame {
+    padding: clamp(1.5rem, 10.5vw, 7rem) clamp(1rem, 20.6vw, 13.625rem);
+  }
+
+  .cs-cobalt-showcase-frame img,
+  .cs-claridad-showcase-frame img,
+  .cs-designops-showcase-frame img,
+  .cs-cobalt-hero-media-frame img,
+  .cs-claridad-hero-media-frame img,
+  .cs-designops-hero-media-frame img,
+  .cs-cobalt-principles-media img,
+  .cs-claridad-principles-media img,
+  .cs-designops-principles-media img,
+  .cs-cobalt-showcase-frame .cs-case-video,
+  .cs-claridad-showcase-frame .cs-case-video,
+  .cs-designops-showcase-frame .cs-case-video,
+  .cs-cobalt-hero-media-frame .cs-case-video,
+  .cs-claridad-hero-media-frame .cs-case-video,
+  .cs-designops-hero-media-frame .cs-case-video {
+    will-change: auto;
   }
 
   .cs-case-video__toggle {

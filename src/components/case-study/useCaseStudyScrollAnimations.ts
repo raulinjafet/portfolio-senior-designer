@@ -33,6 +33,13 @@ function revealElements(
   });
 }
 
+const STATIC_MEDIA_FRAME_CLASS =
+  /^(cs-(cobalt|claridad|designops)-(showcase-frame|hero-media-frame|principles-media))$/;
+
+function isStaticCaseMediaFrame(container: Element): boolean {
+  return [...container.classList].some((cls) => STATIC_MEDIA_FRAME_CLASS.test(cls));
+}
+
 function getParallaxTargets(container: Element) {
   const phone = container.querySelector<HTMLElement>(".cs-claridad-loader-phone");
   if (phone) return [phone];
@@ -42,6 +49,8 @@ function getParallaxTargets(container: Element) {
 
 function applyMediaParallax(containers: Element[]) {
   containers.forEach((container) => {
+    if (isStaticCaseMediaFrame(container)) return;
+
     const targets = getParallaxTargets(container);
     if (!targets.length) return;
 
