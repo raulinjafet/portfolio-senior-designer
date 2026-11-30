@@ -251,7 +251,7 @@ export default function ClariCaseStudy() {
         </div>
       </section>
 
-      <CaseStudyNextMarquee href="/work/cobalt-design-system" />
+      <CaseStudyNextMarquee href="/work/disenar-claridad-desde-cero" />
     </article>
   );
 }

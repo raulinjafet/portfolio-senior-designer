@@ -63,6 +63,11 @@
     "headingAccent": " una decisión.",
     "headingSecond": "No solo una interfaz.",
     "items": {
+      "clari": {
+        "title": "Clari POS.",
+        "category": "Producto · Comercio · 0-to-1",
+        "imageAlt": "Clari POS: dashboard móvil, POS multimoneda y gestión de inventario"
+      },
       "disenar-claridad-desde-cero": {
         "title": "Diseñar claridad desde cero.",
         "category": "Producto · Identidad · Sistemas",

@@ -253,7 +253,7 @@ export default function DesignOpsEnQikCaseStudy() {
         </div>
       </section>
 
-      <CaseStudyNextMarquee href="/work/disenar-claridad-desde-cero" />
+      <CaseStudyNextMarquee href="/work/clari" />
     </article>
   );
 }
