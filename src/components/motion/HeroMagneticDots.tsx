@@ -157,13 +157,19 @@ export default function HeroMagneticDots({
     });
     resizeObserver.observe(canvas);
 
-    band.addEventListener("pointermove", onPointerMove);
+    const onPointerEnter = (event: PointerEvent) => {
+      onPointerMove(event);
+    };
+
+    band.addEventListener("pointermove", onPointerMove, true);
+    band.addEventListener("pointerenter", onPointerEnter);
     band.addEventListener("pointerleave", onPointerLeave);
 
     return () => {
       window.cancelAnimationFrame(rafRef.current);
       resizeObserver.disconnect();
-      band.removeEventListener("pointermove", onPointerMove);
+      band.removeEventListener("pointermove", onPointerMove, true);
+      band.removeEventListener("pointerenter", onPointerEnter);
       band.removeEventListener("pointerleave", onPointerLeave);
     };
   }, []);

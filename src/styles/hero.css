@@ -38,12 +38,6 @@
     transform-origin: center top;
   }
 
-  @media (min-width: 1024px) {
-    .hero-band-grid {
-      mask-image: radial-gradient(ellipse 745px 550px at 0% 0%, black 30%, transparent 75%);
-    }
-  }
-
   .hero-band .type-eyebrow {
     color: var(--alias-text-accent-neutral-inverse);
   }
