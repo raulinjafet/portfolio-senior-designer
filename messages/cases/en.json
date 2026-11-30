@@ -133,6 +133,105 @@
       "Today, seeing the system adopted by designers, developers, and leaders across the bank is one of the greatest satisfactions of my career."
     ]
   },
+  "clari": {
+    "metadata": {
+      "title": "Clari POS — Raulyn Ladera",
+      "description": "Case study: 0-to-1 design of a mobile-first PWA for store operations, multi-currency POS, and informal credit in Venezuela."
+    },
+    "hero": {
+      "badge": "Clari POS",
+      "title": "0-to-1 design of a mobile-first PWA for real store control."
+    },
+    "labels": {
+      "challenge": "The challenge",
+      "summary": "Project summary.",
+      "architectureSection": "We designed for the reality behind the counter.",
+      "architectureLabel": "The system",
+      "technicalSection": "Hidden technical complexity, total clarity on screen.",
+      "technicalLabel": "Architecture",
+      "impact": "The impact",
+      "learning": "The learning"
+    },
+    "challengeParagraphs": [
+      "Running a minimarket and rotisserie chicken business in Venezuela, I faced a critical gap between market POS/ERP systems and what actually happens at the register. Every existing solution required a computer or tablet, stable internet, extra investment in UPS backup power, and was packed with unnecessary corporate features.",
+      "At peak hours, charging a sale meant weighing the product, opening a calculator, looking up the day's exchange rate (BCV), and multiplying manually. Poor traceability also left the business blind to real profit, critical inventory, and accounts receivable (informal credit)."
+    ],
+    "summaryCards": [
+      {
+        "id": "role",
+        "label": "Role",
+        "value": "Founder & Lead Product Designer",
+        "accent": true
+      },
+      {
+        "id": "tools",
+        "label": "Tools",
+        "value": "Figma · Next.js · Tailwind CSS · Supabase",
+        "accent": false
+      },
+      {
+        "id": "duration",
+        "label": "Duration",
+        "value": "3+ months and still evolving.",
+        "accent": false
+      },
+      {
+        "id": "principles",
+        "label": "Principles",
+        "value": "Mobile-First · Offline-First · Hick's & Fitts's Law",
+        "accent": false
+      },
+      {
+        "id": "enabler",
+        "label": "Enabler of",
+        "value": "Multi-Currency POS · WhatsApp Credit · Multi-Tenant",
+        "accent": false
+      },
+      {
+        "id": "keyResult",
+        "label": "Key outcome",
+        "value": "< 10 sec per checkout · 50+ active stores",
+        "accent": true
+      }
+    ],
+    "showcaseAlt": "Clari mobile showcase: multi-currency POS, dashboard, and inventory management.",
+    "technicalShowcaseAlt": "Multi-tenant architecture and roles in Clari.",
+    "architectureIntro": "Clari was designed around two operational principles:",
+    "principlesItems": [
+      "An Offline-First architecture with full ability to record sales, inventory, and payments without relying on constant internet or power, syncing to the cloud when connectivity returns.",
+      "Radical cognitive load reduction by removing traditional bloatware so any operator can create products and charge from their phone one-handed, with no training."
+    ],
+    "architectureClosing": "The goal wasn't to replicate a desktop ERP on a small screen — it was to give merchants immediate financial clarity.",
+    "gridAlts": {
+      "fiados": "Informal credit module and WhatsApp statements.",
+      "demo": "Clari interface demo at the register.",
+      "multimoneda": "Multi-currency POS screen in USD and bolívares.",
+      "product": "Two-step product creation flow."
+    },
+    "gridCaptions": {
+      "fiados": "Digitizing informal credit tied to the current rate, sending account statements via WhatsApp in one tap.",
+      "multimoneda": "Fast checkout in USD and Bolívares with up-to-date BCV rates, mixed payments, and automatic IGTF calculation."
+    },
+    "technicalParagraphs": [
+      "To deliver a fluid experience without sacrificing financial control, I designed a multi-tenant architecture with isolated databases and granular role management.",
+      "Cashiers run a fast, restricted sales view at the register while owners audit cash closings, operating expenses, shrinkage, and real profitability from anywhere.",
+      "By structuring the system as a Progressive Web App (PWA) installable on Android and iOS without app stores, we removed storage and hardware barriers, letting any entrepreneur set up a catalog and start selling in under three minutes."
+    ],
+    "impactSectionTitle": "Clari will transform how stores control their cash flow.",
+    "impactItems": [
+      "Multi-currency checkouts resolved in under 10 seconds with no calculation errors.",
+      "100% operational continuity through internet outages or power failures.",
+      "Daily, weekly, and monthly visibility into real profit, costs, and low stock.",
+      "Faster recovery of informal credit accounts aligned to the day's exchange rate.",
+      "Active commercial validation with 50+ businesses and 15,000+ processed operations."
+    ],
+    "impactClosing": "What started to solve an operational need in my own minimarket now scales to rotisseries, groceries, and clothing stores under an accessible SaaS model.",
+    "learningTitle": "Designing Clari reminded me that the best interface understands the user's human and economic context.",
+    "learningParagraphs": [
+      "I learned that real product design value isn't in adding features — it's in the judgment to remove everything that gets in the way during critical operations.",
+      "Taking this product from a real counter need to a production platform reinforced my end-to-end vision: connecting user empathy, technical architecture, and business model in one experience."
+    ]
+  },
   "designops": {
     "metadata": {
       "title": "Optimizing Figma Architecture — Raulyn Ladera",

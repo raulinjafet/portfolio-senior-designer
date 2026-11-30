@@ -133,6 +133,105 @@
       "Hoy, ver cómo el sistema es adoptado por diseñadores, developers y líderes dentro del banco es una de las mayores satisfacciones de mi carrera."
     ]
   },
+  "clari": {
+    "metadata": {
+      "title": "Clari POS — Raulyn Ladera",
+      "description": "Caso de estudio: diseño 0-to-1 de una PWA mobile-first para control de comercios, POS multimoneda y fiados en Venezuela."
+    },
+    "hero": {
+      "badge": "Clari POS",
+      "title": "Diseño 0-to-1 de una PWA mobile-first para el control real de comercios."
+    },
+    "labels": {
+      "challenge": "El desafío",
+      "summary": "Resumen del proyecto.",
+      "architectureSection": "Pensamos en la realidad del mostrador.",
+      "architectureLabel": "El sistema",
+      "technicalSection": "Complejidad técnica oculta, claridad total en pantalla.",
+      "technicalLabel": "Arquitectura",
+      "impact": "El impacto",
+      "learning": "El aprendizaje"
+    },
+    "challengeParagraphs": [
+      "Al operar un minimarket y venta de pollos en Venezuela, me enfrenté a una brecha crítica entre los sistemas POS/ERP del mercado y la realidad del mostrador. Todas las soluciones existentes exigían computadora o tablet, conexión estable a internet, inversión extra en respaldos eléctricos (UPS) y estaban saturadas de funciones corporativas innecesarias.",
+      "En hora pico, cobrar una venta requería pesar el producto, abrir una calculadora, buscar la tasa cambiaria del día (BCV) y multiplicar manualmente. Además, la falta de trazabilidad dejaba al negocio a ciegas sobre ganancias reales, inventario crítico y cuentas por cobrar (fiados)."
+    ],
+    "summaryCards": [
+      {
+        "id": "role",
+        "label": "Rol",
+        "value": "Founder & Lead Product Designer",
+        "accent": true
+      },
+      {
+        "id": "tools",
+        "label": "Herramientas",
+        "value": "Figma · Next.js · Tailwind CSS · Supabase",
+        "accent": false
+      },
+      {
+        "id": "duration",
+        "label": "Duración",
+        "value": "+3 meses y en evolución continua.",
+        "accent": false
+      },
+      {
+        "id": "principles",
+        "label": "Principios",
+        "value": "Mobile-First · Offline-First · Ley de Hick & Fitts",
+        "accent": false
+      },
+      {
+        "id": "enabler",
+        "label": "Habilitador de",
+        "value": "POS Multimoneda · Fiados por WhatsApp · Multi-Tenant",
+        "accent": false
+      },
+      {
+        "id": "keyResult",
+        "label": "Resultado clave",
+        "value": "< 10 seg por cobro · +50 comercios activos",
+        "accent": true
+      }
+    ],
+    "showcaseAlt": "Showcase móvil de Clari: POS multimoneda, dashboard y gestión de inventario.",
+    "technicalShowcaseAlt": "Vista de arquitectura multi-tenant y roles en Clari.",
+    "architectureIntro": "Clari fue diseñado bajo dos principios operativos clave:",
+    "principlesItems": [
+      "Una arquitectura Offline-First ya que tiene la capacidad total para registrar ventas, inventario y abonos sin depender de internet o electricidad constante, sincronizando en la nube al recuperar señal.",
+      "La reducción radical de carga cognitiva al eliminar el bloatware tradicional para que cualquier operador pueda crear productos y cobrar desde su teléfono con una sola mano y sin capacitación."
+    ],
+    "architectureClosing": "El objetivo no era replicar un ERP de escritorio en una pantalla pequeña, sino darle claridad financiera inmediata al comerciante.",
+    "gridAlts": {
+      "fiados": "Módulo de fiados y estado de cuenta por WhatsApp.",
+      "demo": "Demostración de interfaz de Clari en el mostrador.",
+      "multimoneda": "Pantalla de POS multimoneda en USD y bolívares.",
+      "product": "Flujo de creación de producto en dos pasos."
+    },
+    "gridCaptions": {
+      "fiados": "Digitalización de créditos informales (fiados) vinculados a la tasa vigente, permitiendo enviar estados de cuenta por WhatsApp con un toque.",
+      "multimoneda": "Cobro rápido en USD y Bolívares con tasa BCV actualizada al instante, soporte para pagos mixtos y cálculo automático de IGTF."
+    },
+    "technicalParagraphs": [
+      "Para lograr una experiencia fluida sin sacrificar control financiero, diseñé una arquitectura multi-tenant con bases de datos aisladas y gestión de roles granulares.",
+      "Esto permite que los cajeros operen una vista de venta rápida y restringida en el mostrador, mientras el dueño audita cierres de caja, gastos operativos, mermas y rentabilidad real desde cualquier lugar.",
+      "Al estructurar el sistema como una Progressive Web App (PWA) instalable directamente en Android e iOS sin pasar por tiendas de aplicaciones, eliminamos barreras de almacenamiento y hardware costoso, logrando que cualquier emprendedor configure su catálogo y empiece a vender en menos de 3 minutos."
+    ],
+    "impactSectionTitle": "Clari va a transformar la forma en que los comercios controlan su caja.",
+    "impactItems": [
+      "Cobros multimoneda resueltos en menos de 10 segundos sin errores de cálculo.",
+      "Continuidad operativa al 100% ante caídas de internet o fallas eléctricas.",
+      "Visibilidad diaria, semanal y mensual de ganancias reales, costos e inventario bajo.",
+      "Recuperación ágil de cuentas por cobrar (fiados) ajustadas a la tasa del día.",
+      "Validación comercial activa con más de 50 negocios y +15,000 operaciones procesadas."
+    ],
+    "impactClosing": "Lo que nació para resolver una necesidad operativa en mi propio minimarket hoy escala hacia nuevos rubros comerciales como pollerías, bodegones y tiendas de ropa bajo un modelo SaaS accesible.",
+    "learningTitle": "Diseñar Clari me recordó que la mejor interfaz es la que entiende el contexto humano y económico del usuario.",
+    "learningParagraphs": [
+      "Entendí que el verdadero valor del Product Design no está en agregar más funcionalidades, sino en tener el criterio para eliminar todo lo que estorba en el momento crítico de la operación.",
+      "Llevar este producto desde una necesidad real en el mostrador hasta una plataforma en producción consolidó mi visión de extremo a extremo: conectar empatía de usuario, arquitectura técnica y modelo de negocio en una sola experiencia."
+    ]
+  },
   "designops": {
     "metadata": {
       "title": "Optimización de la arquitectura de Figma — Raulyn Ladera",
