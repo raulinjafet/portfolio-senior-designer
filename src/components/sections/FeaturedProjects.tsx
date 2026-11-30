@@ -248,27 +248,25 @@ export default function FeaturedProjects() {
               onMouseMove={handleRowMove}
               onMouseLeave={handleRowLeave}
             >
-              <div className="project-row-inner">
+              <Link
+                href={`/work/${project.slug}`}
+                className="project-row-inner project-row-link"
+                onClick={() => {
+                  setHoveringProject(false);
+                  setHoveringLink(false);
+                }}
+              >
                 <span className="type-eyebrow">{project.id}</span>
 
                 <h3 className="type-project-title max-w-3xl will-change-transform">
-                  <Link
-                    href={`/work/${project.slug}`}
-                    className="project-title inline-block transition-colors hover:text-primary"
-                    onClick={() => {
-                      setHoveringProject(false);
-                      setHoveringLink(false);
-                    }}
-                  >
-                    {project.title}
-                  </Link>
+                  <span className="project-title inline-block transition-colors">{project.title}</span>
                 </h3>
 
                 <div className="project-row-meta">
                   <p className="project-row-category">{project.category}</p>
                   <p className="project-row-year">{project.year}</p>
                 </div>
-              </div>
+              </Link>
             </article>
           ))}
         </div>

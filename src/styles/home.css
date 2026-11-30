@@ -230,11 +230,18 @@
 
   .project-row {
     border-bottom: 1px solid var(--alias-border-01);
+  }
+
+  .project-row-link {
     padding-block: var(--spacing-medium);
+    text-decoration: none;
+    color: inherit;
+    cursor: inherit;
+    outline-offset: 4px;
   }
 
   @media (min-width: 640px) {
-    .project-row {
+    .project-row-link {
       padding-block: var(--project-row-padding-y);
     }
   }
